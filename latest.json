@@ -1,11 +1,11 @@
 {
-  "version": "1.1.13",
-  "notes": "Confirmar la recepción ahora aplica los precios. Ya no hay que entrar producto por producto después: los precios que ven en la pantalla antes de confirmar son los que quedan. Si no quieren que una línea mueva su precio, la desmarcan y esa se queda como está. Y cuando el botón de confirmar no se deja, la pantalla ahora dice cuál línea y qué le falta, con un botón para ir directo ahí — antes sólo se ponía un recuadro rojo que había que buscar entre todas las líneas. También lee mejor las facturas donde el proveedor pone el paquete en el texto de la unidad, como P10, aunque el código diga pieza.",
-  "pub_date": "2026-09-19T04:27:52Z",
+  "version": "1.1.14",
+  "notes": "Ya se pueden cargar facturas que traen un cargo que no es mercancía — un seguro, un manejo, un cargo del proveedor. Antes el sistema los obligaba a darlo de alta como si fuera una refacción, y quedaba un producto llamado Seguro en el catálogo, con precio y listo para venderse. Ahora se marca como gasto, no se da de alta ningún producto, y el total de la factura sigue cuadrando. También se ve la clave del SAT de cada línea, que es la que dice si algo es refacción o servicio.",
+  "pub_date": "2026-09-20T19:29:40Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sYzJ4aklyNmsvcmdnWDNWTS96SGl1c25OUTFoSUMxbFV4b1diNndFY1NvUGJNcVZGRXdIY0FQTWMzV0tzQ2p4NnhXM3NrTUxLSWxWQTI2TlJXc1BCRmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg5NzkxOTc5CWZpbGU6WGFobsOkdGUtT1NfMS4xLjEzX3g2NC1zZXR1cC5leGUKTlk0Z0dPdFBwRTZ3U3FIYWlwWlQzOXp6ZVhCdzZ2OEEvVm9XbUZXQVFiUUZna2Zyc0pBQTMrUkxNb01OczhwcmZpQlhaeHc0djE2V0hqb04vanpaRFE9PQo=",
-      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.1.13/Xahnate-OS_1.1.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sYy9PQVBrQjJFZTNiNVBCNHEzcWNnOHBBcDZiTFJ0YW51TWczMUF6OTdHcTdrcXBUakpPYUx4UUozVnBOZEVTZGlBRTJaZmpsei90dUZ5K2FBY1J4Z1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg5OTMxOTE0CWZpbGU6WGFobsOkdGUtT1NfMS4xLjE0X3g2NC1zZXR1cC5leGUKNFlqTEdtakdVQzJYVmtpWS8yMWc3Z0E2SklKVXhJcW9jSGFyb2czdWcreTllOW50VnZIZmxGenp2REpRcSs3SUtOdE51T3pjT2tXRWtFNHdHK1phQXc9PQo=",
+      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.1.14/Xahnate-OS_1.1.14_x64-setup.exe"
     }
   }
 }
