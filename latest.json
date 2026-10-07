@@ -1,11 +1,11 @@
 {
-  "version": "1.1.14",
-  "notes": "Ya se pueden cargar facturas que traen un cargo que no es mercancía — un seguro, un manejo, un cargo del proveedor. Antes el sistema los obligaba a darlo de alta como si fuera una refacción, y quedaba un producto llamado Seguro en el catálogo, con precio y listo para venderse. Ahora se marca como gasto, no se da de alta ningún producto, y el total de la factura sigue cuadrando. También se ve la clave del SAT de cada línea, que es la que dice si algo es refacción o servicio.",
-  "pub_date": "2026-09-20T19:29:40Z",
+  "version": "1.1.15",
+  "notes": "Cuando cambian los márgenes de una familia, la pantalla ahora dice cuántos productos se movieron de verdad — no todos se mueven, porque el redondeo a medio peso se come los cambios chicos. Y se puede deshacer: los márgenes vuelven a como estaban y los precios también. Si después del cambio alguien le puso precio a mano a un producto, ese no se toca y la pantalla les dice cuáles fueron y quién los movió.",
+  "pub_date": "2026-10-07T05:13:14Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sYy9PQVBrQjJFZTNiNVBCNHEzcWNnOHBBcDZiTFJ0YW51TWczMUF6OTdHcTdrcXBUakpPYUx4UUozVnBOZEVTZGlBRTJaZmpsei90dUZ5K2FBY1J4Z1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg5OTMxOTE0CWZpbGU6WGFobsOkdGUtT1NfMS4xLjE0X3g2NC1zZXR1cC5leGUKNFlqTEdtakdVQzJYVmtpWS8yMWc3Z0E2SklKVXhJcW9jSGFyb2czdWcreTllOW50VnZIZmxGenp2REpRcSs3SUtOdE51T3pjT2tXRWtFNHdHK1phQXc9PQo=",
-      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.1.14/Xahnate-OS_1.1.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sYzhFUTdsRTZXMmR6L0Z4OWtRN1EvNDBjcUY3R0JmQjl4a016TENuQlExZ0lZUjdVU2tlQWNTcEhFVGVoeDR5MWIzalR5b21ySFNnQ3U0TnlFczR2VmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMzQ5NjYwCWZpbGU6WGFobsOkdGUtT1NfMS4xLjE1X3g2NC1zZXR1cC5leGUKZTViRnV1UCtSZ21id08wTEd3bjhHMk44MGQ5aERXd21vWkpzQzZPcHFNOEtRNytJeWUwcEN6dE9oRHNrQkdXYUVMeWpvc3ZucVVyZ1pIT2Z6bnFYQnc9PQo=",
+      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.1.15/Xahnate-OS_1.1.15_x64-setup.exe"
     }
   }
 }
