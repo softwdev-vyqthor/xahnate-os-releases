@@ -1,11 +1,11 @@
 {
-  "version": "1.1.15",
-  "notes": "Cuando cambian los márgenes de una familia, la pantalla ahora dice cuántos productos se movieron de verdad — no todos se mueven, porque el redondeo a medio peso se come los cambios chicos. Y se puede deshacer: los márgenes vuelven a como estaban y los precios también. Si después del cambio alguien le puso precio a mano a un producto, ese no se toca y la pantalla les dice cuáles fueron y quién los movió.",
-  "pub_date": "2026-10-07T05:13:14Z",
+  "version": "1.1.16",
+  "notes": "Cuando hagan un ajuste o un traspaso de un producto que no tiene dueño, el sistema ahora les pide elegir si es de Saúl o de Eloísa. Así esas piezas ya no salen como SIN RFC en el reporte para la factura global. Si no saben de quién es, pregunten antes de elegir.",
+  "pub_date": "2026-10-21T04:47:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sYzhFUTdsRTZXMmR6L0Z4OWtRN1EvNDBjcUY3R0JmQjl4a016TENuQlExZ0lZUjdVU2tlQWNTcEhFVGVoeDR5MWIzalR5b21ySFNnQ3U0TnlFczR2VmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMzQ5NjYwCWZpbGU6WGFobsOkdGUtT1NfMS4xLjE1X3g2NC1zZXR1cC5leGUKZTViRnV1UCtSZ21id08wTEd3bjhHMk44MGQ5aERXd21vWkpzQzZPcHFNOEtRNytJeWUwcEN6dE9oRHNrQkdXYUVMeWpvc3ZucVVyZ1pIT2Z6bnFYQnc9PQo=",
-      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.1.15/Xahnate-OS_1.1.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sYzU2S3lNUllReEw0VW9oN2ZZeHlEcTluMWJKbmk0WHY1Z2o0cHNiT2llbjFqdDEyVnZGSGlCSWNMMGZsUzZ4MFRPSlJmVDk5SGVPMW1MSXFoWmdwSVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTU3OTQ2CWZpbGU6WGFobsOkdGUtT1NfMS4xLjE2X3g2NC1zZXR1cC5leGUKMS9mNnNTRk9jRC8vT3pvWTlORU5tbjR4TXpHbGN5WkJOK0RiZWQwcS95OGpONDRiUkRFL2hFY1NFZDQ1RUdDSEwzd0ZDQ1FHQlBZNWJWWHFuZGRTQUE9PQo=",
+      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.1.16/Xahnate-OS_1.1.16_x64-setup.exe"
     }
   }
 }
