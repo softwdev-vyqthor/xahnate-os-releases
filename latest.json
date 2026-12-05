@@ -1,11 +1,11 @@
 {
-  "version": "1.1.16",
-  "notes": "Cuando hagan un ajuste o un traspaso de un producto que no tiene dueño, el sistema ahora les pide elegir si es de Saúl o de Eloísa. Así esas piezas ya no salen como SIN RFC en el reporte para la factura global. Si no saben de quién es, pregunten antes de elegir.",
-  "pub_date": "2026-10-21T04:47:33Z",
+  "version": "1.2.0",
+  "notes": "Ya pueden hacer devoluciones desde el nuevo Hub de Ventas. Buscan el ticket, eligen las piezas que regresan, y antes de confirmar el sistema les dice cuánto se abona a la deuda del cliente y cuánto sale en efectivo. Las piezas vuelven al inventario de la sucursal donde se recibe la devolución. Si una pieza regresó dañada, se saca por Ajuste de inventario. El permiso «Hub de Ventas» lo dan Saúl o Eloísa desde Permisos.",
+  "pub_date": "2026-12-05T06:38:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sYzU2S3lNUllReEw0VW9oN2ZZeHlEcTluMWJKbmk0WHY1Z2o0cHNiT2llbjFqdDEyVnZGSGlCSWNMMGZsUzZ4MFRPSlJmVDk5SGVPMW1MSXFoWmdwSVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNTU3OTQ2CWZpbGU6WGFobsOkdGUtT1NfMS4xLjE2X3g2NC1zZXR1cC5leGUKMS9mNnNTRk9jRC8vT3pvWTlORU5tbjR4TXpHbGN5WkJOK0RiZWQwcS95OGpONDRiUkRFL2hFY1NFZDQ1RUdDSEwzd0ZDQ1FHQlBZNWJWWHFuZGRTQUE9PQo=",
-      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.1.16/Xahnate-OS_1.1.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sYzFZcy9rQklwZ2x6NUJ2VWttcmZiOSsrVEdlT0xoRlcwbkZxdFN1NTZ4YWZkWWY5U0VCc0pFM3ZRVnBzSnNJVEZHcVBiRVp5TlFiSlduMUZVMDdkc2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyMzMzCWZpbGU6WGFobsOkdGUtT1NfMS4yLjBfeDY0LXNldHVwLmV4ZQptSjc1T2VPWCt0RkUvZ2pvQ2JVWEJWRFRuOWtWZTluZHFJYmRwQmdnWWFTWkhUZTBtRWFMVjN1MlRIaEozOUEwamtSSlpsV0NFTmJLb09RU3ZlRU9DUT09Cg==",
+      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.2.0/Xahnate-OS_1.2.0_x64-setup.exe"
     }
   }
 }
