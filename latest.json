@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "notes": "Ya pueden hacer devoluciones desde el nuevo Hub de Ventas. Buscan el ticket, eligen las piezas que regresan, y antes de confirmar el sistema les dice cuánto se abona a la deuda del cliente y cuánto sale en efectivo. Las piezas vuelven al inventario de la sucursal donde se recibe la devolución. Si una pieza regresó dañada, se saca por Ajuste de inventario. El permiso «Hub de Ventas» lo dan Saúl o Eloísa desde Permisos.",
-  "pub_date": "2026-12-05T06:38:00Z",
+  "version": "1.3.0",
+  "notes": "Si se va el internet, ya pueden seguir buscando productos en la pantalla de venta, por clave o con el buscador. La caja guarda una copia del catálogo y avisa de qué fecha y hora son los precios y las existencias. Para cobrar todavía se necesita conexión, y también para iniciar sesión: mientras no haya internet, no cierren la aplicación. La copia se guarda sola después de iniciar sesión con internet, así que hay que entrar una vez con conexión para que quede lista.",
+  "pub_date": "2026-12-28T03:38:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sYzFZcy9rQklwZ2x6NUJ2VWttcmZiOSsrVEdlT0xoRlcwbkZxdFN1NTZ4YWZkWWY5U0VCc0pFM3ZRVnBzSnNJVEZHcVBiRVp5TlFiSlduMUZVMDdkc2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyMzMzCWZpbGU6WGFobsOkdGUtT1NfMS4yLjBfeDY0LXNldHVwLmV4ZQptSjc1T2VPWCt0RkUvZ2pvQ2JVWEJWRFRuOWtWZTluZHFJYmRwQmdnWWFTWkhUZTBtRWFMVjN1MlRIaEozOUEwamtSSlpsV0NFTmJLb09RU3ZlRU9DUT09Cg==",
-      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.2.0/Xahnate-OS_1.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sY3dkek5rUVFpSnh6d1dvVnR3VnFoZWFtNFRUK01JK0RuMVF1amRNeXlqRDdyalRscFR4OUZkV0Rkdm9qM0F3ZHFjbldwQjZzNWdtZ1RYS2ZwYWdtZ1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI4NzY3CWZpbGU6WGFobsOkdGUtT1NfMS4zLjBfeDY0LXNldHVwLmV4ZQp6OXVyQ2xIMWRvRTkwS1NSL3pzbDJaM0VYYitMUldGYVpKNVhXaFE0TWZpOTY2RE9QTm1MYi82bTNld0NEVFFTSzJJMUI0YjJ1dDZQRGh2L0RPdzdEUT09Cg==",
+      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.3.0/Xahnate-OS_1.3.0_x64-setup.exe"
     }
   }
 }
