@@ -1,11 +1,11 @@
 {
-  "version": "1.3.0",
-  "notes": "Si se va el internet, ya pueden seguir buscando productos en la pantalla de venta, por clave o con el buscador. La caja guarda una copia del catálogo y avisa de qué fecha y hora son los precios y las existencias. Para cobrar todavía se necesita conexión, y también para iniciar sesión: mientras no haya internet, no cierren la aplicación. La copia se guarda sola después de iniciar sesión con internet, así que hay que entrar una vez con conexión para que quede lista.",
-  "pub_date": "2026-12-28T03:38:23Z",
+  "version": "1.3.1",
+  "notes": "Ya pueden entrar con su PIN aunque no haya internet, para buscar productos y consultar precios y existencias. Para cobrar todavía se necesita conexión. Para que funcione, cada persona tiene que entrar una vez con internet en cada caja, y dura 7 días desde la última vez que entró con conexión. Además, la sesión ahora se cierra a los 5 minutos sin uso en lugar de 1, y un administrador puede cambiar ese tiempo en Ajustes, «Cierre automático de sesión».",
+  "pub_date": "2027-01-02T04:24:36Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sY3dkek5rUVFpSnh6d1dvVnR3VnFoZWFtNFRUK01JK0RuMVF1amRNeXlqRDdyalRscFR4OUZkV0Rkdm9qM0F3ZHFjbldwQjZzNWdtZ1RYS2ZwYWdtZ1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDI4NzY3CWZpbGU6WGFobsOkdGUtT1NfMS4zLjBfeDY0LXNldHVwLmV4ZQp6OXVyQ2xIMWRvRTkwS1NSL3pzbDJaM0VYYitMUldGYVpKNVhXaFE0TWZpOTY2RE9QTm1MYi82bTNld0NEVFFTSzJJMUI0YjJ1dDZQRGh2L0RPdzdEUT09Cg==",
-      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.3.0/Xahnate-OS_1.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSbzV1VVEvZk9sY3p6ZHZaaG9kK0s0eTQ0QVl2RUh5SStoWWdyRytJLzVxcTQ2Qjk3NFllZ01jbXZBTHp2UTZac2xFZHJheWdUa1R5VWd3ZkNpcjcyb1l4RkNnQ2NYb1EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUyMzY5CWZpbGU6WGFobsOkdGUtT1NfMS4zLjFfeDY0LXNldHVwLmV4ZQpvL0dHQnc5T1JqZ2NPTEUvTjZ4bkFQZnFGcHVoeWFCdjRoT29iUkdrbVpWbjBFcExZeXF6NkRZUWY4MDNWVlJ0a3B3cUhVWmJoLzhFL2lGV3M3OHBBUT09Cg==",
+      "url": "https://github.com/softwdev-vyqthor/xahnate-os-releases/releases/download/v1.3.1/Xahnate-OS_1.3.1_x64-setup.exe"
     }
   }
 }
